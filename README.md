@@ -2,6 +2,8 @@
 
 Escena de acción retro estilo *Mega Man* (NES) en **C puro TrueColor (24-bit)** con paleta **Gruvbox Material** (`#282828`), solo ASCII y sin flags.
 
+![gmega](assets/preview.png)
+
 ## Compilar e instalar
 
 ```bash
